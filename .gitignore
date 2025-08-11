@@ -1,0 +1,9 @@
+# Windows system files
+.Thumbs.db
+
+# Node.js dependencies
+Frontend/node_modules
+Backend/node_modules
+
+# Environment variables
+.env
